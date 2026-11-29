@@ -10,8 +10,8 @@ Roll & Brew is our **SE-E Group 03** web project: a multi-page website for a nei
 
 ## Project Links
 
-- **Live Website:** [TODO: Live Website URL]
-- **Google Form (User Feedback):** [TODO: Google Form URL]
+- **Live Website: https://muhammad-talha-khan2058.github.io/SE-E_Group03_RollAndBrew/
+- **Google Form (User Feedback): https://docs.google.com/forms/d/e/1FAIpQLSe7cHEwfwO6mxno4MsARb1lTzET_0HwThfNX-YPHQLpze7Hfg/viewform?usp=publish-editor
 - **GitHub Repository:** https://github.com/Muhammad-Talha-Khan2058/SE-E_Group03_RollAndBrew
 
 ---
