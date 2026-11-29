@@ -94,3 +94,9 @@ SE-E_Group03_RollAndBrew/
 ## AI Image Disclosure
 
 AI-generated images used on this site (including the logo and hero background) were generated with [TODO: AI tool name] (see individual AI session logs in `docs/ai-logs/` for session notes).
+
+---
+
+## User Feedback Form
+
+- **Project Feedback Survey:** [Submit Feedback via Google Form](https://forms.gle/urnuiyq2JrED1Ltc9)
